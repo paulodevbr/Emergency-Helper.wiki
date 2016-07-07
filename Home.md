@@ -18,9 +18,9 @@ Visando todos estes aspectos e justificativas, o Emergency Helper devera prover 
 
 ### 5. Exclusões do Projeto
 
-Rodar em celulares Android com versões inferiores a 4.0.3.
-Funcionalidades de controle de acesso e conta.
-Navegação para outros locais que não sejam os hospitais cadastrados na aplicação.
+- Rodar em celulares Android com versões inferiores a 4.0.3  
+- Funcionalidades de controle de acesso e conta  
+- Navegação para outros locais que não sejam os hospitais cadastrados na aplicação
 
 ### 6. Metodologia
 
