@@ -18,9 +18,9 @@ Visando todos estes aspectos e justificativas, o Emergency Helper devera prover 
 
 ### 5. Exclusões do Projeto
 
-Não faz parte do escopo deste produto o funcionamento correto da aplicação em um aparelho mobile que não provem de permissões e serviços ativos necessários para execução correta do sistema.
+Rodar em celulares Android com versões inferiores a 4.0.3.
 Funcionalidades de controle de acesso e conta.
-Navegação para outros locais que não seja os hospitais cadastrados na aplicação.
+Navegação para outros locais que não sejam os hospitais cadastrados na aplicação.
 
 ### 6. Metodologia
 
